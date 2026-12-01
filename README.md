@@ -3,7 +3,7 @@
 
 **Name:** Patrick Carmona Otamias
 
-**Section:** [Enter your section]
+**Section:** [COC-FAB-CPE2-01]
 
 ## About This Repository
 
